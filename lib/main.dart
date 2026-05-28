@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:device_preview/device_preview.dart';
 
-import 'Features/login/injection_container.dart';
+import 'Features/login/di/injection_container.dart';
 import 'Features/login/presentation/pages/login_page.dart';
 import 'Features/login/routes/login_routes.dart';
-import 'Features/publications/injection_container.dart';
+import 'Features/publications/di/injection_container.dart';
 import 'Features/publications/presentation/pages/publications_page.dart';
 import 'Features/publications/routes/publications_routes.dart';
-import 'Features/sigin/injection_container.dart';
+import 'Features/sigin/di/injection_container.dart';
 import 'Features/sigin/presentation/pages/sigin_page.dart';
 import 'Features/sigin/routes/sigin_routes.dart';
 import 'Theme/theme.dart';
